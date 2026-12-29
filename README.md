@@ -1,2 +1,1 @@
-# my-public-post-2027
-Public content sharing
+Ce que j'ai appris en promouvant mes projets : mieux vaut dix vrais comptes que mille faux. Je l'ai compris à mes dépens. Depuis, je passe par une plateforme de micro-tâches, https://fr.mrpopular.net/etask/, où des personnes réelles effectuent les actions demandées. Le tarif démarre à quelques centimes par tâche, donc on peut tester sans stress et voir ce qui marche. Pas de promesse magique, juste une méthode honnête et abordable pour donner un premier coup de pouce à son contenu. #marketing
